@@ -29,7 +29,7 @@
 ### 📈 GitHub Analytics
 
 <div align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/ShalinTimalsina">
     <img src="https://github-readme-stats.vercel.app/api?username=ShalinTimalsina&show_icons=true&theme=transparent&hide_border=true&title_color=2088FF&icon_color=2088FF&text_color=777777" alt="GitHub Stats" width="48%" />
   </a>
   <a href="https://github.com/YOUR_GITHUB_USERNAME">
