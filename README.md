@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi there! <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Hi.gif" width="30" />
 
-<!--
-**ShalinTimalsina/ShalinTimalsina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" width="35" /> About Me:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ☁️ I'm a certified **AWS Solutions Architect** and a passionate Cloud & DevOps Learner
+- 🔭 I'm currently Learning to build scalable cloud architectures and robust CI/CD pipelines
+- 🌱 I am currently learning advanced automation techniques
+- 💬 Ask me about: **AWS architecture, Infrastructure as Code, and CI/CD best practices**
+- ⚡ Mindset: I embrace the open-source mindset to turn complex challenges into clean, automated solutions
+- 👨‍💻 Tech I work on:
+
+<br>
+
+<div align="center">
+
+| Category | Technologies |
+| :--- | :--- |
+| **☁️ Cloud, OS & Web Servers** | <img src="https://skillicons.dev/icons?i=aws,linux,nginx,apache" valign="middle" alt="Cloud, OS and Web Servers" /> |
+| **⚙️ IaC & Containerization** | <img src="https://skillicons.dev/icons?i=docker,terraform,ansible" valign="middle" alt="DevOps and Containers" /> |
+| **🚀 Version Control & CI/CD** | <img src="https://skillicons.dev/icons?i=git,github,githubactions" valign="middle" alt="CI/CD and Git" /> |
+| **💻 Languages & Frameworks** | <img src="https://skillicons.dev/icons?i=bash,python,nodejs,fastapi" valign="middle" alt="Languages and Frameworks" /> |
+
+</div>
+
+---
+
+### 📈 GitHub Analytics
+
+<div align="center">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://github-readme-stats.vercel.app/api?username=ShalinTimalsina&show_icons=true&theme=transparent&hide_border=true&title_color=2088FF&icon_color=2088FF&text_color=777777" alt="GitHub Stats" width="48%" />
+  </a>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=ShalinTimalsina&theme=transparent&hide_border=true&title_color=2088FF&icon_color=2088FF&text_color=777777" alt="GitHub Streak" width="48%" />
+  </a>
+</div>
+
+---
+
+<br>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shalin-timalsina11/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:salintimalsina01@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" />
+  </a>
+</p>
