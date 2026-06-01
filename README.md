@@ -4,12 +4,12 @@
 
 ### <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" width="35" /> About Me:
 
-- ☁️ I'm a certified **AWS Solutions Architect** and a passionate Cloud & DevOps Learner
-- 🔭 I'm currently Learning to build scalable cloud architectures and robust CI/CD pipelines
-- 🌱 I am currently learning advanced automation techniques
-- 💬 Ask me about: **AWS architecture, Infrastructure as Code, and CI/CD best practices**
-- ⚡ Mindset: I embrace the open-source mindset to turn complex challenges into clean, automated solutions
-- 👨‍💻 Tech I work on:
+-  I'm a certified **AWS Solutions Architect** and a passionate Cloud & DevOps Learner
+-  I'm currently Learning to build scalable cloud architectures and robust CI/CD pipelines
+-  I am currently learning advanced automation techniques
+-  Ask me about: **AWS architecture, Infrastructure as Code, and CI/CD best practices**
+-  Mindset: I embrace the open-source mindset to turn complex challenges into clean, automated solutions
+-  Tech I work on:
 
 <br>
 
