@@ -17,10 +17,10 @@
 
 | Category | Technologies |
 | :--- | :--- |
-| **☁️ Cloud, OS & Web Servers** | <img src="https://skillicons.dev/icons?i=aws,linux,nginx,apache" valign="middle" alt="Cloud, OS and Web Servers" /> |
-| **⚙️ IaC & Containerization** | <img src="https://skillicons.dev/icons?i=docker,terraform,ansible" valign="middle" alt="DevOps and Containers" /> |
-| **🚀 Version Control & CI/CD** | <img src="https://skillicons.dev/icons?i=git,github,githubactions" valign="middle" alt="CI/CD and Git" /> |
-| **💻 Languages & Frameworks** | <img src="https://skillicons.dev/icons?i=bash,python,nodejs,fastapi" valign="middle" alt="Languages and Frameworks" /> |
+| ** Cloud, OS & Web Servers** | <img src="https://skillicons.dev/icons?i=aws,linux,nginx,apache" valign="middle" alt="Cloud, OS and Web Servers" /> |
+| ** IaC & Containerization** | <img src="https://skillicons.dev/icons?i=docker,terraform,ansible" valign="middle" alt="DevOps and Containers" /> |
+| ** Version Control & CI/CD** | <img src="https://skillicons.dev/icons?i=git,github,githubactions" valign="middle" alt="CI/CD and Git" /> |
+| ** Languages & Frameworks** | <img src="https://skillicons.dev/icons?i=bash,python,nodejs,fastapi" valign="middle" alt="Languages and Frameworks" /> |
 
 </div>
 
